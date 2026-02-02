@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Expresso Shop",
+    "slug": "expresso",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/coffee/mocha.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/coffee/mocha.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/coffee/mocha.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
