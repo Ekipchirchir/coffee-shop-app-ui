@@ -1,6 +1,6 @@
 import { BlurView } from 'expo-blur'
 import React from 'react'
-import { StyleSheet, Text, View, Image, TouchableOpacity } from 'react-native'
+import { StyleSheet, Text, View, Image, TouchableOpacity, ScrollView } from 'react-native'
 import { SafeAreaView } from 'react-native-safe-area-context'
 import { Ionicons } from '@expo/vector-icons';
 import EvilIcons from '@expo/vector-icons/EvilIcons';
@@ -19,8 +19,10 @@ const coffeeTypes = [
 function Home({navigation}) {
   return (
     <SafeAreaView style={{ flex: 1}}>
+      
       <View style={styles.background} />
       <BlurView  intensity={100} tint='dark' style={styles.glassContainer}>
+        <ScrollView style={{ flex: 1, flexDirection: 'column'}}>
 
         <View style={styles.header}>
           <EvilIcons name="location" size={22} color="#fff" />
@@ -86,8 +88,9 @@ function Home({navigation}) {
             </View>
           ))}
         </View>
-
+       </ScrollView>
       </BlurView>
+      
     </SafeAreaView>
   )
 }
@@ -117,7 +120,7 @@ const styles = StyleSheet.create({
   locationText: {
     color: "#fff",
     fontSize: 15,
-    fontWeight: "600"
+    fontFamily: 'Axiforma-Black',
   },
   signatureCoffeeSection: {
     backgroundColor: "#873b9a",
@@ -135,20 +138,20 @@ const styles = StyleSheet.create({
   },
   sigCoffeeDesc: {
     marginRight: 10,
-    
+    fontFamily: 'Axiforma-Medium',
   },
   sigCoffeeTittle: {
     color: "#fff",
-    fontSize: 18,
-    fontWeight: "800",
+    fontSize: 14,
+    fontFamily: 'Axiforma-Black',
     paddingTop: 50,
-    paddingRight: 20,
+    paddingRight: 40,
     paddingHorizontal: 10,
   },
   sigCoffeeText: {
     color: "#fff", 
     fontSize: 15, 
-    fontWeight: "300", 
+    fontFamily: 'Axiforma-Regular', 
     paddingVertical: 20,
     paddingHorizontal: 10,
     marginRight: 90,
@@ -169,7 +172,7 @@ const styles = StyleSheet.create({
     borderColor: "rgba(255, 255, 255, 0.19)",
     borderRadius: 24,
     paddingVertical: 12,
-    paddingHorizontal: 25
+    paddingHorizontal: 16
   },
   drinksButtonHighlight: {
     backgroundColor: "#873b9a",
@@ -177,13 +180,13 @@ const styles = StyleSheet.create({
     borderColor: "rgba(255,255,255,0.08)",
     borderRadius: 24,
     paddingVertical: 12,
-    paddingHorizontal:34
+    paddingHorizontal:24
   },
 
   drinkText: {
     color: "#fff",
     fontSize: 13,
-    fontWeight: "800",
+    fontFamily: 'Axiforma-Regular',
     textAlign: "center",
   },
 
@@ -225,8 +228,8 @@ coffeeImage: {
 },
 
 coffeeName: {
-  fontSize: 14,
-  fontWeight: "700",
+  fontSize: 13,
+  fontFamily: 'Axiforma-Medium',
   color: "#fff",
   marginTop: 8,
 },
@@ -248,7 +251,7 @@ cardFooter: {
 
 coffeePrice: {
   fontSize: 15,
-  fontWeight: "800",
+  fontFamily: 'Axiforma-Medium',
   color: "yellow",
 },
 
